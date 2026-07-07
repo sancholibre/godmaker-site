@@ -1,0 +1,150 @@
+{
+  "source": "/Users/alecsantiago/Documents/GodMaker Project/GodMaker Text Only.docx",
+  "notes": {
+    "order_basis": "Order follows the chapter sequence in the body of the book. NOTE: the Table of Contents lists a different order (Rioscuro first: Rioscuro, Tzolquixtli, Serenovento, Brighidan, Marafado, Finnaghall, Estremoz, Quauhtemoczin), but the actual chapters run Tzolquixtli first and Rioscuro last.",
+    "toc_epithets": "TOC epithets, verbatim: Rioscuro 'the knowing', tzolquixtli 'the radiant', Serenovento 'the empty', Brighidan 'the many', Marafado 'the Pathfinder', finnaghall 'the Stargazer', estremoz 'the IRON', Quauhtemoczin 'the pillar'.",
+    "spelling_variant": "The Tzolquixtli chapter heading spells the name 'Tzolquitli' (no x) in both the chapter title and 'Legend of tzolquitli' heading; the TOC and all legend prose use 'Tzolquixtli'. Treat 'Tzolquixtli' as canonical.",
+    "estremoz_gender": "Estremoz's chapter heading says 'The Iron god' but the legend consistently genders her female ('she', 'her', 'the goddess').",
+    "verbatim_caveat": "Quotes marked as fragments are verbatim substrings of longer sentences; original casing/punctuation preserved."
+  },
+  "project_premise": [
+    "Do not depend on others to define your values. Create your own gods.",
+    "This is not a religion. This is me drawing the map that will guide my life and my actions. I have taken parts of myself and ascribed them to symbols, which I intend to believe in as such. Symbols of the best version of myself",
+    "The dolls in this book are kachina dolls, used originally by Native Americans to denote stages of growth.",
+    "I invite you to join me and decide for yourself who you want to be. I truly hope that you create your own gods."
+  ],
+  "gods": {
+    "Tzolquixtli": {
+      "order": 1,
+      "epithet": "the radiant god",
+      "styled_as": "god",
+      "domain": "the god of the sun and fire",
+      "domain_note": "Legend text: 'Tzolquixtli, the god of the sun and fire'; also called 'the radiant deity of the individual soul'. Chapter intro: 'this god is the deity of sun and fire'.",
+      "origin": "Influenced by the Mexican heritage, this god is the deity of sun and fire and is heavily tied to the concept of being one's most genuine self, of being absolutely true to one's individualism and uniqueness.",
+      "virtue": "Individuality",
+      "virtue_as_stated": "individualism and uniqueness",
+      "quotes": [
+        "Freedom, Xico, is not about where you can go, but about how you feel where you are.",
+        "Freedom is bringing your entire self as you move through the world.",
+        "The birds may soar in the skies, but that is their adventure and you have your own."
+      ],
+      "gist": "The sun god grants a monkey named Xico his wish to become a bird; miserable and alien in the sky, Xico is restored and learns that freedom means being fully himself where he already belongs."
+    },
+    "Serenovento": {
+      "order": 2,
+      "epithet": "the empty god",
+      "styled_as": "god",
+      "domain": "the God of the water and winds",
+      "domain_note": "Legend text: 'Serenovento, the God of the water and winds'; also twice called 'the God of the Calm'. Chapter intro: 'Serenovento controls the water and the winds, representing tranquility, peace, and balance in the face of change'.",
+      "origin": "A Portuguese-Spanish hybrid, combining 'sereno' (calm) and 'vento' (wind) Serenovento controls the water and the winds, representing tranquility, peace, and balance in the face of change.",
+      "virtue": "Tranquility",
+      "virtue_as_stated": "tranquility",
+      "quotes": [
+        "All is as it should be.",
+        "Time held no grip on Serenovento.",
+        "He was an anchor in the storm of transformation, never to falter, never to sway."
+      ],
+      "gist": "An empty, wind-swept god sits on one beach for centuries, watching battles, trade, and generations rise and pass, and finally exhales a single breath of complete acceptance."
+    },
+    "Brighidán": {
+      "order": 3,
+      "epithet": "the many god",
+      "styled_as": "goddess",
+      "domain": "the goddess of empathy, humanity, and unity",
+      "domain_note": "Legend text: 'Brighidán, the goddess of empathy, humanity, and unity'.",
+      "origin": "Mixing Irish roots with the Goddess Brigid, known for wisdom, healing, and metalwork, and the powerful suffix -án, Brighidán embodies empathy, humanity, and unity.",
+      "virtue": "Empathy",
+      "virtue_as_stated": "empathy",
+      "quotes": [
+        "She felt their pain as her own.",
+        "Brighidán, moved by their desperation, gathered their pain within her, cradling it tenderly, as a mother would cradle her child.",
+        "Her divine warmth surged into the arid soil, breathing sustenance into the very heart of Manna."
+      ],
+      "gist": "When famine strikes the land of Manna, the goddess takes her people's suffering into herself and pours it back through her hands into the earth, turning shared pain into a harvest that heals the land."
+    },
+    "Marafado": {
+      "order": 4,
+      "epithet": "the Pathfinder god",
+      "styled_as": "god",
+      "domain": "the god of resourcefulness, determination, and courage",
+      "domain_note": "Chapter intro: 'Marafado is the god of resourcefulness, determination, and courage, always finding a way to succeed and never accepting defeat.'",
+      "origin": "In Portuguese, Marafado means \"sly or crafty.\" Marafado is the god of resourcefulness, determination, and courage, always finding a way to succeed and never accepting defeat.",
+      "virtue": "Pathfinding/Determination",
+      "virtue_as_stated": "Resourcefulness and Determination",
+      "quotes": [
+        "He maintained the pace of a charge from the helm of the front lines, never from the rear.",
+        "But Marafado was not to be denied.",
+        "there is always a way to navigate a choppy sea, even if you must sail directly through the waves."
+      ],
+      "quotes_note": "Quote 3 is a verbatim fragment of: 'Reminded that even when things seem bleak, there is always a way to navigate a choppy sea, even if you must sail directly through the waves.'",
+      "gist": "The warrior god leads his army into a trap where shadow spirits seal them inside a mountain pass; when levers and toil fail, he sprouts four extra arms and hurls the boulder aside, carving his men a path to freedom."
+    },
+    "Finnaghall": {
+      "order": 5,
+      "epithet": "The Stargazer god",
+      "styled_as": "god",
+      "domain": "Finnaghall represents optimism, curiosity, and creativity",
+      "domain_note": "No 'god of X' phrase appears; the chapter intro states 'Finnaghall represents optimism, curiosity, and creativity.' The legend calls him 'the curious god' and 'a timeless wanderer and child of inspiration and curiosity'.",
+      "origin": "From Irish heritage, combining the legendary warrior Fionn with -ghall (meaning stranger), Finnaghall represents optimism, curiosity, and creativity.",
+      "virtue": "Awareness",
+      "virtue_as_stated": "curiosity and creativity",
+      "quotes": [
+        "Finnaghall had a knack for seeing the things that others missed",
+        "Finnaghall knew that even the smallest beings had their own rules, traditions, and celebrations",
+        "For in every direction, Finnaghall found magic."
+      ],
+      "quotes_note": "Quotes 1 and 2 are verbatim fragments of longer sentences.",
+      "gist": "A wandering god dances with insects, follows his curiosity deep into a cave and finds his way out by the glow of a bioluminescent mushroom, then escapes a mother pterodactyl's talons because his explorations taught him where the lake lay."
+    },
+    "Estremoz": {
+      "order": 6,
+      "epithet": "The Iron god",
+      "styled_as": "goddess",
+      "domain": "Estremoz embodies the spirit of adaptibility and resilience, holding dominion over stone and earth",
+      "domain_note": "Chapter intro (verbatim, including the source's spelling 'adaptibility'). The chapter heading says 'The Iron god' but the legend genders her female: 'she was the beacon of resilience and adaptability', 'her ruling over the stone and earth was firm and fair', 'the goddess'.",
+      "origin": "Derived from Portuguese heritage, named after a historic city in Portugal. Estremoz embodies the spirit of adaptibility and resilience, holding dominion over stone and earth.",
+      "virtue": "Adaptability",
+      "virtue_as_stated": "adaptibility and resilience",
+      "quotes": [
+        "She was as adaptable as the very stones she reigned over",
+        "The surprise was unexpected, but she was not derailed.",
+        "Despite time, her kingdom, her people, and the stone around them all remained unshaken."
+      ],
+      "quotes_note": "Quote 1 is a verbatim fragment of: 'She was as adaptable as the very stones she reigned over, enduring change as they do - able to be shaped, yet constant in inherent form.'",
+      "gist": "A malevolent spirit's cursed gift transforms the stone goddess into a songbird, then a cat, then a seed; she adapts to each form, finally growing for two years into a tree whose bark spells the Old Magic charm that lets her handmaid break the curse."
+    },
+    "Quauhtemoczin": {
+      "order": 7,
+      "epithet": "The pillar god",
+      "styled_as": "god",
+      "domain": "Quauhtemoczin embodies loyalty, integrity, and community",
+      "domain_note": "Chapter intro: 'Inspired by Mexican heritage, this god would carry the spirit of all Aztec Emperors within him. Quauhtemoczin embodies loyalty, integrity, and community.' His temple 'stood as an effigy to service, selflessness, and an unyielding devotion to his people'.",
+      "origin": "Inspired by Mexican heritage, this god would carry the spirit of all Aztec Emperors within him. Quauhtemoczin embodies loyalty, integrity, and community.",
+      "virtue": "Service",
+      "virtue_as_stated": "integrity and community",
+      "quotes": [
+        "He understood the cosmic order, the rhythm of highs and lows, but he refused to watch his people perish.",
+        "His divine temple, wreathed in stardust, stood as an effigy to service, selflessness, and an unyielding devotion to his people.",
+        "By breaking down his home, he could transform the divine stones into a shield of resilience for his people"
+      ],
+      "quotes_note": "Quote 3 is a verbatim fragment of a sentence that continues ', teaching them to build new homes from its fragments that were unbreakable by the spirit wrath.'",
+      "gist": "As the dark epoch of the Shadowscape ravages his people, the pillar god dismantles his own temple for their shelter, empties his vaults for their tools, and finally gives his own divine body to feed them, leaving his soul in a buried amulet, and is found rebuilding when the darkness lifts."
+    },
+    "Rioscuro": {
+      "order": 8,
+      "epithet": "the knowing god",
+      "styled_as": "god",
+      "domain": "Rioscuro carries the mortality of mankind, and the awareness of death",
+      "domain_note": "Chapter intro: 'A blend of the Spanish words for 'king' and 'dark', Rioscuro carries the mortality of mankind, and the awareness of death. Only Rioscuro knows what is on the other side.' Legend: 'As the Keeper of Darkness, he was the conservator of night, secrets, and mysteries, wielding the power of shadow and illusion.' Addressed as 'O Rioscuro, great god of Night'.",
+      "origin": "A blend of the Spanish words for 'king' and 'dark', Rioscuro carries the mortality of mankind, and the awareness of death. Only Rioscuro knows what is on the other side.",
+      "virtue": "Remembrance of Death",
+      "virtue_as_stated": "death awareness",
+      "quotes": [
+        "Death is not an end, but a transformation. It is not a void but a transition.",
+        "But by giving them Death, Rioscuro also gave them Life.",
+        "Death is the constant companion that teaches us to value life, to see its beauty, its worth."
+      ],
+      "gist": "The god of darkness who first introduced Death to the world receives a grieving man who begs him to destroy it, and instead teaches him that mortality is what gives life its sweetness; the man leaves and accepts a flower from Death's own hand."
+    }
+  }
+}
