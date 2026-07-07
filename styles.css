@@ -231,6 +231,13 @@ section,footer{position:relative;padding:0 6vw}
   letter-spacing:.28em;text-transform:uppercase;color:var(--dim);
 }
 
+/* wide shrine (Estremoz): the bear is horizontal and would swallow a centered
+   name — ride the name high so it clears her back */
+@media (min-width:821px){
+  .shrine--wide .shrine-name{align-items:flex-start;padding-top:10vh}
+  .shrine--wide .doll--wide{margin-top:10vh}
+}
+
 /* ---------- V. the path ---------- */
 .path{padding-top:14vh;padding-bottom:14vh;display:flex;flex-direction:column;gap:3.5rem}
 .path-lead{
