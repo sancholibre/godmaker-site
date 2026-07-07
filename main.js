@@ -1,5 +1,6 @@
 // THE GODMAKER PROJECT — motion layer
 // Progressive enhancement: without JS (or with reduced motion) everything stays visible.
+// Perf rules: animate transform/opacity only; Lenis and GSAP share one ticker.
 
 document.documentElement.classList.add('js');
 
@@ -17,22 +18,26 @@ document.querySelectorAll('.rv').forEach(el => io.observe(el));
 window.addEventListener('load', () => {
   if (reduced) return;
 
-  if (window.Lenis) {
-    const lenis = new Lenis({ lerp: 0.09 });
-    function raf(t) { lenis.raf(t); requestAnimationFrame(raf); }
-    requestAnimationFrame(raf);
-    if (window.ScrollTrigger) lenis.on('scroll', ScrollTrigger.update);
+  let lenis = null;
 
-    // anchor links through Lenis
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', (ev) => {
-        const target = document.querySelector(a.getAttribute('href'));
-        if (!target) return;
-        ev.preventDefault();
-        lenis.scrollTo(target, { offset: 0, duration: 1.4 });
-      });
-    });
+  if (window.Lenis && window.gsap) {
+    lenis = new Lenis({ lerp: 0.14 });
+    // single ticker: GSAP drives Lenis, Lenis updates ScrollTrigger
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+    if (window.ScrollTrigger) lenis.on('scroll', ScrollTrigger.update);
   }
+
+  // anchor links (through Lenis when present, native otherwise)
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (ev) => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (!target) return;
+      ev.preventDefault();
+      if (lenis) lenis.scrollTo(target, { duration: 1.2 });
+      else target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
 
   if (window.gsap && window.ScrollTrigger) {
     gsap.registerPlugin(ScrollTrigger);
@@ -41,19 +46,22 @@ window.addEventListener('load', () => {
       const doll = shrine.querySelector('.doll');
       const name = shrine.querySelector('.shrine-name span');
 
+      // doll parallax — transform only, on a plain image layer
       gsap.fromTo(doll,
-        { y: '6%' },
+        { yPercent: 5 },
         {
-          y: '-6%', ease: 'none',
-          scrollTrigger: { trigger: shrine, start: 'top bottom', end: 'bottom top', scrub: 0.6 }
+          yPercent: -5, ease: 'none',
+          scrollTrigger: { trigger: shrine, start: 'top bottom', end: 'bottom top', scrub: 0.5 }
         }
       );
 
+      // name rises and fades in — transform/opacity only (never letter-spacing:
+      // that forces text re-layout every frame)
       gsap.fromTo(name,
-        { letterSpacing: '0.14em', opacity: 0.4 },
+        { yPercent: 12, opacity: 0.25 },
         {
-          letterSpacing: '0.03em', opacity: 0.9, ease: 'none',
-          scrollTrigger: { trigger: shrine, start: 'top 85%', end: 'center center', scrub: 0.6 }
+          yPercent: 0, opacity: 0.9, ease: 'none',
+          scrollTrigger: { trigger: shrine, start: 'top 90%', end: 'center center', scrub: 0.5 }
         }
       );
     });
