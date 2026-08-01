@@ -258,7 +258,22 @@
     <h2>The GodMaker Book</h2>
     <p>Eight legends and eight essays — one for every god. The full record of the first pantheon.</p>
     <p class="provenance">&ldquo;The dolls in this book are kachina dolls, used originally by Native Americans to denote stages of growth.&rdquo;</p>
-    <a class="book-link" href="https://www.deaconsantiago.com/book/godmaker" target="_blank" rel="noopener">Read the book</a>
+
+    <!-- The gate: the book in trade for an address. Posts to the one emails
+         table on deaconsantiago.com (source: godmaker); the download itself is
+         a plain cross-origin navigation, no ceremony needed. -->
+    <form class="gate" id="book-gate" novalidate>
+      <p class="gate-lead">The book is free. Leave an address and it downloads now, and when I write something new, you&rsquo;ll hear from me.</p>
+      <div class="gate-row">
+        <input class="gate-input" id="gate-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button class="book-link gate-submit" id="gate-submit" type="submit">Take the book</button>
+      </div>
+      <p class="gate-note" id="gate-note" role="status"></p>
+    </form>
+    <div class="gate-open" id="gate-open" hidden>
+      <p class="gate-lead">The book is yours.</p>
+      <a class="book-link" href="https://deaconsantiago.com/api/download/godmaker">Download again</a>
+    </div>
   </div>
   <div class="archive rv">
     <span class="label">From the archive — the gods as they sit on the shelf</span>
@@ -275,7 +290,12 @@
 <!-- COLOPHON -->
 <footer class="colophon">
   <span class="mark">Godmaker<span class="dot">.</span></span>
-  <p>godmakerproject.com &middot; a project by <a href="https://www.deaconsantiago.com" target="_blank" rel="noopener">Deacon Santiago</a></p>
+  <p>godmakerproject.com &middot; a project by <a href="https://deaconsantiago.com" target="_blank" rel="noopener">Deacon Santiago</a></p>
+  <p class="colophon-links">
+    <a href="https://www.youtube.com/@GroundedSanti" target="_blank" rel="noopener">YouTube</a>
+    &middot;
+    <a href="https://www.findtheways.com" target="_blank" rel="noopener">Substack</a>
+  </p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
