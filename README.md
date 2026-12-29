@@ -4,8 +4,8 @@
 
 Single-scroll narrative site for the Godmaker Project: eight gods, eight virtues,
 each god a kachina figure with a legend, presented as shrines in a candlelit-reliquary
-treatment. Ends with the path for visitors to build their own pantheon, and links to
-[the book](https://www.deaconsantiago.com/book/godmaker).
+treatment. After Rioscuro, readers can download [the free book](https://deaconsantiago.com/book/godmaker)
+and see more photographs of the figures.
 
 All load-bearing copy is verbatim from the GodMaker book (source of truth:
 `~/Documents/GodMaker Project/GodMaker Text Only.docx`). Connective glue is minimal
